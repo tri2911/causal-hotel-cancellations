@@ -1,0 +1,10 @@
+# Cached dataset (auto-downloaded by the notebooks on first run)
+hotel_bookings.csv
+
+# Python / Jupyter cruft
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store

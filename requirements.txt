@@ -1,0 +1,15 @@
+# Core data and plotting
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+
+# Modeling and causal inference
+scikit-learn>=1.4
+dowhy>=0.12
+networkx>=3.2
+statsmodels>=0.14
+scipy>=1.11
+
+# Notebook environment
+jupyter>=1.0
